@@ -1,1 +1,1 @@
-{"price": 3557.9700000000003, "signal": "WAIT", "session": "London", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "UK Uptrend, waiting pullback to $3563.16 or breakout $3573.07 | 3/3 left this session", "time": "2026-12-31T10:16:26.918050"}
+{"price": 3551.56, "signal": "SELL", "session": "London", "sig_type": "Breakout", "entry": 3551.56, "sl": 3557.56, "tp1": 3545.56, "tp2": 3539.56, "reason": "UK Breakdown below 1H Low $3559.02 | RSI 18", "time": "2026-12-31T10:28:42.869803"}
