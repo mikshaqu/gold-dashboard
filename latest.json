@@ -1,1 +1,1 @@
-{"price": 3571.31, "signal": "WAIT", "session": "New York", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "US Uptrend, waiting pullback to $3570.5 or breakout $3578.32 | 2/3 left this session", "time": "2026-12-31T17:34:05.309322"}
+{"price": 3569.48, "signal": "BUY", "session": "New York", "sig_type": "Pullback", "entry": 3569.48, "sl": 3563.48, "tp1": 3575.48, "tp2": 3581.48, "reason": "US Uptrend + Pullback to 20 EMA | RSI 59", "time": "2026-12-31T17:46:21.506291"}
