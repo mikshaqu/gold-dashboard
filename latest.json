@@ -1,1 +1,1 @@
-{"price": 3551.56, "signal": "SELL", "session": "London", "sig_type": "Breakout", "entry": 3551.56, "sl": 3557.56, "tp1": 3545.56, "tp2": 3539.56, "reason": "UK Breakdown below 1H Low $3559.02 | RSI 18", "time": "2026-12-31T10:28:42.869803"}
+{"price": 3551.01, "signal": "SELL", "session": "London", "sig_type": "Breakout", "entry": 3551.01, "sl": 3557.01, "tp1": 3545.01, "tp2": 3539.01, "reason": "UK Breakdown below 1H Low $3551.56 | RSI 17", "time": "2026-12-31T10:31:19.374675"}
