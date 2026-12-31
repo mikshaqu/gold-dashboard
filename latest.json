@@ -1,1 +1,1 @@
-{"price": 3556.92, "signal": "BUY", "session": "London", "sig_type": "Pullback", "entry": 3556.92, "sl": 3550.92, "tp1": 3562.92, "tp2": 3568.92, "reason": "UK Uptrend + Pullback to 20 EMA | RSI 49", "time": "2026-12-31T11:31:24.061845"}
+{"price": 3560.96, "signal": "WAIT", "session": "London", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "UK London quota done - 3/3 signals. Next session soon.", "time": "2026-12-31T11:46:26.622100"}
