@@ -1,1 +1,1 @@
-{"price": 3576.8300000000004, "signal": "BUY", "session": "Tokyo", "sig_type": "Pullback", "entry": 3576.8300000000004, "sl": 3570.8300000000004, "tp1": 3582.8300000000004, "tp2": 3588.8300000000004, "reason": "JP Uptrend + Pullback to 20 EMA | RSI 50", "time": "2026-12-31T22:31:22.331025"}
+{"price": 3575.79, "signal": "WAIT", "session": "Tokyo", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "JP Tokyo quota done - 3/3 signals. Next session soon.", "time": "2026-12-31T22:46:20.461187"}
