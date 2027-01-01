@@ -1,1 +1,1 @@
-{"price": 3572.13, "signal": "BUY", "session": "London", "sig_type": "Pullback", "entry": 3572.13, "sl": 3566.13, "tp1": 3578.13, "tp2": 3584.13, "reason": "UK Uptrend + Pullback to 20 EMA | RSI 74", "time": "2027-01-01T11:16:22.788699"}
+{"price": 3572.13, "signal": "WAIT", "session": "London", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "UK Uptrend, waiting pullback to $3572.1 or breakout $3572.21 | 2/3 left this session", "time": "2027-01-01T11:31:17.543692"}
