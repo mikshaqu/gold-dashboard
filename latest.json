@@ -1,1 +1,1 @@
-{"price": 3567.06, "signal": "WAIT", "session": "Tokyo", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "JP Downtrend, waiting pullback to $3569.04 or breakdown $3565.87 | 3/3 left this session", "time": "2027-01-01T22:31:18.905854"}
+{"price": 3565.7400000000002, "signal": "SELL", "session": "Tokyo", "sig_type": "Pullback", "entry": 3565.7400000000002, "sl": 3571.7400000000002, "tp1": 3559.7400000000002, "tp2": 3553.7400000000002, "reason": "JP Downtrend + Pullback to 20 EMA | RSI 39", "time": "2027-01-01T22:46:20.584918"}
