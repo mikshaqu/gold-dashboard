@@ -1,1 +1,1 @@
-{"price": 3552.42, "signal": "WAIT", "session": "Tokyo", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "JP Tokyo quota done - 3/3 signals. Next session soon.", "time": "2027-01-02T06:58:00.203366"}
+{"price": 3551.88, "signal": "SELL", "session": "London", "sig_type": "Pullback", "entry": 3551.88, "sl": 3557.88, "tp1": 3545.88, "tp2": 3539.88, "reason": "UK Downtrend + Pullback to 20 EMA | RSI 41", "time": "2027-01-02T07:01:21.368778"}
