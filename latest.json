@@ -1,1 +1,1 @@
-{"price": 3550.81, "signal": "WAIT", "session": "New York", "sig_type": "", "entry": 0.0, "sl": 0.0, "tp1": 0.0, "tp2": 0.0, "reason": "US Downtrend, waiting pullback to $3550.64 or breakdown $3542.41 | 3/3 left this session", "time": "2027-01-02T16:13:34.739411"}
+{"price": 3551.8700000000003, "signal": "SELL", "session": "New York", "sig_type": "Pullback", "entry": 3551.8700000000003, "sl": 3557.8700000000003, "tp1": 3545.8700000000003, "tp2": 3539.8700000000003, "reason": "US Downtrend + Pullback to 20 EMA | RSI 50", "time": "2027-01-02T16:16:18.928579"}
